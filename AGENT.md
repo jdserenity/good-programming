@@ -1,7 +1,9 @@
 ## Workflow Rules
 
 - When the user states product scope, business rules, stack preferences, or other durable facts in conversation, **write them to the right doc immediately**: product and system intent go in `ARCHITECTURE.md`; unresolved work and decisions go in `TODO.md` (resolved items checked with agent name and date). **Do not** park product specification in `AGENT.md`.
+- `ARCHITECTURE.md` must contain only confirmed facts/decisions. Do not write TBDs, open questions, or speculative options there; put all undecided items in `TODO.md` only.
 - NEVER EVER GREP THE ENTIRE CODEBASE IF LOOKING AT ARCHITECTURE.md WOULD SUFFICE. YOU WASTE MY FUCKING TOKENS LIKE YOU DON'T KNOW THEY COST MONEY. I DON'T EVER WANT TO SEE THAT AGAIN UNLESS *ABSOLUTELY* NECESSARY.
+- Do not use Homebrew for installs or environment setup unless the user explicitly asks for Homebrew.
 - Tests are required for every implemented behavior.
 - Prefer Test Driven Development when adding or changing functionality.
 - Favor simple, inspectable technology choices over unnecessary complexity.

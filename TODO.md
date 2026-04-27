@@ -31,5 +31,5 @@ Format: `- [x] … — AgentName — YYYY-MM-DD` or `- [ ] …`
 - [ ] **DRM plan** — education milestone tied to host + client support; not blocking PD v0 but must block naive “we’ll figure it out in prod” for paid indie.
 - [ ] **Regional pricing** — yes/no and how it interacts with Stripe + tax.
 - [ ] **Compliance checkpoint** — before meaningful EU traffic and before money: GDPR-style basics, privacy policy, data retention, subprocessors (Stripe, email, video host); **timing** per resolved “EU / GDPR-style compliance” deferral above.
-- [ ] **Define first automated test target** once stack is chosen (e.g. “catalog query,” “signed URL minting stub,” “Stripe webhook handler”) to start strict TDD.
+- [x] **Define first automated test target** once stack is chosen (e.g. “catalog query,” “signed URL minting stub,” “Stripe webhook handler”) to start strict TDD. — Home page request/response contract (`HomeControllerTest`) — Codex 5.3 — 2026-04-15
 - [ ] **Verify WikiFlix upstream** — license, data fields, and whether we ingest from them or only mirror the same PD sources they use.
